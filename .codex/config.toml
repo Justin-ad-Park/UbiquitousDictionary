@@ -1,0 +1,4 @@
+[mcp_servers.ubiquitous_dictionary]
+enabled = true
+url = "http://127.0.0.1:8081/mcp"
+default_tools_approval_mode = "approve"
